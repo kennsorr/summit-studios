@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summit Studios — Digital Marketing, Web Development & Consulting Agency</title>
+  <meta name="description" content="Summit Studios partners with ambitious businesses to craft data-driven marketing strategies, build high-converting websites, and deliver measurable growth across every digital channel.">
+  <link rel="canonical" href="#">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Summit Studios — Digital Marketing, Web Development & Consulting Agency">
+  <meta property="og:description" content="Where Strategy Meets Digital Excellence. We build brands that dominate digital through marketing, web development, and consulting.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="#">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Summit Studios — Digital Marketing, Web Development & Consulting Agency">
+  <meta name="twitter:description" content="Where Strategy Meets Digital Excellence. We build brands that dominate digital through marketing, web development, and consulting.">
+
+  <!-- Schema.org Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Summit Studios",
+    "url": "#",
+    "description": "Digital marketing, web development, and consulting agency that partners with ambitious businesses to deliver measurable growth.",
+    "sameAs": [],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">S</span>
+        Summit Studios
+      </a>
+      <nav class="header__nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Get Started</a>
+      <button class="header__menu-btn" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== Mobile Nav ========== -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn--primary">Get Started</a>
+  </nav>
+
+  <!-- ========== Hero Section ========== -->
+  <section class="hero" id="home">
+    <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="container hero__container">
+      <div class="hero__inner">
+        <span class="hero__label">Digital Marketing · Web Development · Consulting</span>
+        <h1 class="hero__title">We Build Brands That <span class="gradient-text">Dominate Digital</span></h1>
+        <p class="hero__desc">Summit Studios partners with ambitious businesses to craft data-driven marketing strategies, build high-converting websites, and deliver measurable growth across every digital channel.</p>
+        <div class="hero__actions">
+          <a href="contact.html" class="btn btn--primary btn--lg">Start Your Project</a>
+          <a href="services.html" class="btn btn--outline btn--lg">View Our Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Trusted By (marquee carousel) ========== -->
+  <section class="section section--gray animate-in">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Trusted By</p>
+      </div>
+      <div class="logo-carousel" aria-label="Companies that trust Summit Studios">
+        <div class="logo-carousel__viewport">
+          <div class="logo-carousel__track">
+            <div class="logo-carousel__group">
+              <span class="logo-strip__item">Acme Corp</span>
+              <span class="logo-strip__item">Helios Inc</span>
+              <span class="logo-strip__item">NovaTech</span>
+              <span class="logo-strip__item">Zenith Group</span>
+              <span class="logo-strip__item">Pulse Media</span>
+              <span class="logo-strip__item">Vertex Labs</span>
+            </div>
+            <div class="logo-carousel__group" aria-hidden="true">
+              <span class="logo-strip__item">Acme Corp</span>
+              <span class="logo-strip__item">Helios Inc</span>
+              <span class="logo-strip__item">NovaTech</span>
+              <span class="logo-strip__item">Zenith Group</span>
+              <span class="logo-strip__item">Pulse Media</span>
+              <span class="logo-strip__item">Vertex Labs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Services Overview ========== -->
+  <section class="section section--white animate-in" id="services">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">What We Do</p>
+        <h2 class="section__title">Services Built for Growth</h2>
+        <p class="section__desc">From strategy to execution, we deliver end-to-end digital solutions that help businesses scale faster and smarter.</p>
+      </div>
+      <div class="services-grid">
+        <div class="card">
+          <div class="card__icon">📈</div>
+          <h3 class="card__title">Digital Marketing</h3>
+          <p class="card__text">Data-driven campaigns across search, social, and display that maximize ROI and drive qualified traffic to your business.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">📱</div>
+          <h3 class="card__title">Social Media Management</h3>
+          <p class="card__text">Strategic content creation, community management, and paid social campaigns that grow your brand presence and engagement.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">💻</div>
+          <h3 class="card__title">Web Development</h3>
+          <p class="card__text">High-performance, responsive websites built with modern technologies that convert visitors into customers.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">📲</div>
+          <h3 class="card__title">App Development</h3>
+          <p class="card__text">Native and cross-platform mobile applications designed for seamless user experiences and business impact.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">💬</div>
+          <h3 class="card__title">WhatsApp Automation</h3>
+          <p class="card__text">Automated messaging flows, chatbots, and CRM integrations that streamline customer communication at scale.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">🎯</div>
+          <h3 class="card__title">Strategy Consulting</h3>
+          <p class="card__text">Expert guidance on digital transformation, market positioning, and growth strategy tailored to your business goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Stats Section ========== -->
+  <section class="section section--gray animate-in">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__number">150+</div>
+          <div class="stat__label">Projects Delivered</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">40+</div>
+          <div class="stat__label">Happy Clients</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">95%</div>
+          <div class="stat__label">Client Retention</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">3x</div>
+          <div class="stat__label">Average ROI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Testimonials ========== -->
+  <section class="section section--white animate-in">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Client Love</p>
+        <h2 class="section__title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-viewport">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Summit Studios completely transformed our online presence. Their strategic approach to digital marketing doubled our leads within three months. The team is responsive, creative, and truly invested in our success."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">JM</div>
+            <div>
+              <div class="testimonial__name">James Mitchell</div>
+              <div class="testimonial__role">CEO, Helios Inc</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"The website they built for us isn't just beautiful — it converts. We saw a 180% increase in online inquiries within the first month of launch. Their attention to UX detail is unmatched."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">SR</div>
+            <div>
+              <div class="testimonial__name">Sarah Rodriguez</div>
+              <div class="testimonial__role">Marketing Director, NovaTech</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Working with Summit Studios on our app was a game-changer. They took our vision and delivered a product that exceeded expectations. Professional, on-time, and within budget — everything you want in a partner."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">AK</div>
+            <div>
+              <div class="testimonial__name">Amir Khan</div>
+              <div class="testimonial__role">Founder, Pulse Media</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="testimonials-dots">
+        <button class="active" aria-label="Slide 1"></button>
+        <button aria-label="Slide 2"></button>
+        <button aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA Section ========== -->
+  <section class="cta-section animate-in">
+    <div class="container">
+      <div class="cta-section__inner">
+        <h2>Ready to Elevate Your Digital Presence?</h2>
+        <p>Let's build something extraordinary together. Get a free consultation and discover how Summit Studios can accelerate your growth.</p>
+        <div class="hero__actions" style="justify-content: center;">
+          <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Consultation</a>
+          <a href="services.html" class="btn btn--white btn--lg">View Our Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <span class="footer__logo-icon">S</span>
+            Summit Studios
+          </a>
+          <p>We partner with ambitious businesses to craft data-driven strategies and build digital experiences that deliver measurable growth.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter">↗</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+            <li><a href="services.html#web-development">Web Development</a></li>
+            <li><a href="services.html#web-development">App Development</a></li>
+            <li><a href="services.html">Consulting</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Legal</h4>
+          <ul class="footer__links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Summit Studios. All rights reserved.</span>
+        <div class="footer__bottom-links">
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="terms-of-service.html">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== Cookie Banner ========== -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-banner__inner">
+      <p class="cookie-banner__text">We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies. <a href="cookie-policy.html">Cookie Policy</a></p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--primary btn--sm" id="acceptCookies">Accept All</button>
+        <button class="btn btn--outline btn--sm" id="manageCookies">Manage Preferences</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
